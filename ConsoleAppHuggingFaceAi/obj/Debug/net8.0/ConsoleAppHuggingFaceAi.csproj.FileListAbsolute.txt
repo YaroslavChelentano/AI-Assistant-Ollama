@@ -1,0 +1,17 @@
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\bin\Debug\net8.0\ConsoleAppHuggingFaceAi.exe
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\bin\Debug\net8.0\ConsoleAppHuggingFaceAi.deps.json
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\bin\Debug\net8.0\ConsoleAppHuggingFaceAi.runtimeconfig.json
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\bin\Debug\net8.0\ConsoleAppHuggingFaceAi.dll
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\bin\Debug\net8.0\ConsoleAppHuggingFaceAi.pdb
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.csproj.AssemblyReference.cache
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.AssemblyInfoInputs.cache
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.AssemblyInfo.cs
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.csproj.CoreCompileInputs.cache
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleA.E6EC64B0.Up2Date
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.dll
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\refint\ConsoleAppHuggingFaceAi.dll
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.pdb
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ConsoleAppHuggingFaceAi.genruntimeconfig.cache
+C:\Users\yaros\RiderProjects\ConsoleAppHuggingFaceAi\ConsoleAppHuggingFaceAi\obj\Debug\net8.0\ref\ConsoleAppHuggingFaceAi.dll
